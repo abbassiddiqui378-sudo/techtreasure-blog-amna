@@ -11,3 +11,6 @@ h2 { font-size: 21px; margin-top: 40px; }
 p { line-height: 1.6; color: #515154; }
 .lead { font-size: 19px; }
 a { color: #0066cc; text-decoration: none; }
+
+nav { background: #f5f5f7; padding: 14px; text-align: center; }
+nav a { color: #1d1d1f; font-size: 14px; margin: 0 18px; }
